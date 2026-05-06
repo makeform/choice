@@ -83,6 +83,8 @@ mod = ({root, ctx, data, pubsub, parent, t, i18n}) ->
       * key: keygen!, label: hitf!wrap "#{i18n.language}": 'Option 3'
       ]
   init: ->
+    @mod.valdef = "@plotdb/form:valdef/choice"
+    @mod.valspec = ~> values: lc.cfg?values or []
     i18n.on \languageChanged, ~> _render-option!
     _render-option = debounce 100, ~> if @mod.child.option-view => @mod.child.option-view.render!
     remeta = ~>
