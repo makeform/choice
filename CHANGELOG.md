@@ -4,6 +4,7 @@
 
  - move `@plotdb/srcbuild` to devDependencies
  - fix bug: string label can't be edited. use `fromCtx` to simplify this implementation
+   ( already shipped in the published v4.1.1 package; committed in v4.1.2 )
 
 
 ## v4.1.1
