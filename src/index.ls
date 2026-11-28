@@ -212,8 +212,7 @@ mod = ({root, ctx, data, pubsub, parent, t, i18n}) ->
           key: -> getkey it
           view:
             action: click:
-              text: hitf!edit do
-                obj: ({ctx}) -> ctx.label = if typeof(ctx.label) == \string => {} else ctx{}label
+              text: hitf!edit path: \label, from-ctx: true
               remove: ({node, ctx, views}) ~>
                 cfg = hitf!get!{}config
                 cfg.values = cfg.[]values.filter -> getkey(it) != getkey(ctx)
